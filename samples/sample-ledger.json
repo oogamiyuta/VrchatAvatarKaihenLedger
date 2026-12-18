@@ -1,0 +1,12 @@
+{
+  "SchemaVersion": 1,
+  "Language": "ja",
+  "Avatars": [
+    { "Id": "sample-avatar-a", "Name": "アバターA", "Memo": "ダミー", "BoothUrl": "", "CreatedAt": "2026-12-10T21:00:00" }
+  ],
+  "Records": [
+    { "Id": "sample-record-1", "AvatarId": "sample-avatar-a", "RecordedAt": "2026-12-10T21:30:00",
+      "Category": "outfit", "ItemName": "衣装サンプル01", "ItemVersion": "v1.2",
+      "Memo": "ダミー", "Uploaded": true, "BoothUrl": "" }
+  ]
+}
